@@ -1,5 +1,8 @@
 **Requirement Notes**
 
+**Application Flow Diagram**
+![Application Flow Diagram ](https://github.com/breakbreakdown/webapp/blob/master/img/ApplicationFlowDiagram.png)
+
 **Overall Notes**
 
 - Google session sometimes times out, make sure that this prompts a re-login rather than a page cannot load error or a crash
@@ -39,7 +42,7 @@
     - RGB(209,96,121)
 
 **Sign-Up**
-
+![signup ](https://github.com/breakbreakdown/webapp/blob/master/img/signup.png)
 - Fields
   - Name (text field)
   - Email (text field)
@@ -64,7 +67,7 @@
   - Sends all the fields to the database to store (Name, email, password)
 
 **Sign-In**
-
+![signin ](https://github.com/breakbreakdown/webapp/blob/master/img/signin.png)
 - Fields
   - Input data
     - Email (text field)
@@ -84,7 +87,7 @@
 
 
 **Add Event (popup)**
-
+![add event ](https://github.com/breakbreakdown/webapp/blob/master/img/AddEvent.png)
 - Adds new event and also adds it to the user&#39;s google calendar
 - Fields
   - Title (text field)
@@ -138,7 +141,7 @@
 
 
 **Event Details** (popup)
-
+![event details ](https://github.com/breakbreakdown/webapp/blob/master/img/eventname.png)
 - Color of text fields and buttons match color of the event
 - Title
   - Displays title of the event based on what the user inputed in Add Event popup
@@ -157,7 +160,7 @@
 
 
 **Event Edit** button (popup)
-
+![event edit ](https://github.com/breakbreakdown/webapp/blob/master/img/EventNameEdit.png)
 - Same fields as in the create events popup, except the fields are preloaded with the information already input
 - Change popup to event details after clicking these two buttons below
   - Save edits
@@ -167,7 +170,7 @@
 
 
 **Settings (popup)**
-
+![Setting ](https://github.com/breakbreakdown/webapp/blob/master/img/setting)
 - Email Field
   - Displays user&#39;s current email stored in database with &quot;Email&quot; label
 - Google Account Field
@@ -180,7 +183,7 @@
 
 
 **Edit Settings (popup)**
-
+![EditSetting ](https://github.com/breakbreakdown/webapp/blob/master/img/EditSetting.png)
 - Email Field and Google Account Field
   - Text input pre filled with users current email
   - Allows users to edit the text
@@ -203,7 +206,7 @@
 
 
 **Header Bar**
-
+![homescreen ](https://github.com/breakbreakdown/webapp/blob/master/img/homescreen.png)
 - Profile icon with user name on left of bar
 - Calendar icon with day of week, month, and day in middle of bar
 - Clock icon with current time on right of bar
@@ -226,7 +229,7 @@
     - Event slice is removed from the chart
 
 **Graph**
-
+![homescreen ](https://github.com/breakbreakdown/webapp/blob/master/img/homescreen.png)
 - Free time counter
   - Located in the center of the graph
   - hh/mm/ss counter with &quot;free time&quot; label above it
