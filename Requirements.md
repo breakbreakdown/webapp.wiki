@@ -156,8 +156,7 @@
   - Pop-up to confirm delete with message and confirm and cancel buttons
 
 
-
-- **Event Edit** button (popup)
+**Event Edit** button (popup)
 
 - Same fields as in the create events popup, except the fields are preloaded with the information already input
 - Change popup to event details after clicking these two buttons below
@@ -187,13 +186,12 @@
   - Allows users to edit the text
   - Change email/ change Google Account button
     - Confirm popup to confirm change
-      - Accept button
-        -
-        - Checks if text box is different than user&#39;s current email
-        - If it&#39;s not different, clicking it shows error saying &quot;Email not changed&quot;
-        - If it is different, clicking it changes email in our database and shows green message saying &quot;Change email successful&quot;
-      - Cancel button
-        - Changes email in Email/Google Account field back to current saved email in database
+  - Accept button
+    - Checks if text box is different than user&#39;s current email
+    - If it&#39;s not different, clicking it shows error saying &quot;Email not changed&quot;
+    - If it is different, clicking it changes email in our database and shows green message saying &quot;Change email successful&quot;
+   - Cancel button
+      - Changes email in Email/Google Account field back to current saved email in database
 - Change password
   - Unhides a &quot;Current Password&quot; field, &quot;New Password&quot; field, and a &quot;Confirm New Password Field&quot;
   - Unhides a confirm button.
