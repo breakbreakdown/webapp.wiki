@@ -170,7 +170,7 @@
 
 
 **Settings (popup)**
-![Setting ](https://github.com/breakbreakdown/webapp/blob/master/img/setting)
+![Setting ](https://github.com/breakbreakdown/webapp/blob/master/img/setting.png)
 - Email Field
   - Displays user&#39;s current email stored in database with &quot;Email&quot; label
 - Google Account Field
