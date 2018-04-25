@@ -1,4 +1,3 @@
-# Architectural Specification
 # Global
 
 Properties
