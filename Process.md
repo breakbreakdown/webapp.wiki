@@ -1,32 +1,32 @@
 # Process
 
-* How will you communicate with teammates you depend on? Describe specific tools or settings.
-For general announcements we will use Facebook Messenger. For tasks that require a larger sense of urgency we will contact each other over the phone. We also have established a Google Hangout when we want to meet together to discuss something after our general weekly meeting. We usually define what needs to be done and by who during these meetings, and the team member is expected to complete said task by the given deadline. We have also established an open and non-judging setting for communicating whatever we need to accomplish. This may include help needed on a segment of code or criticizing someone. 
+**How will you communicate with teammates you depend on?**
+- For general announcements we will use Facebook Messenger. For tasks that require a larger sense of urgency we will contact each other over the phone. We also have established a Google Hangout when we want to meet together to discuss something after our general weekly meeting. We usually define what needs to be done and by who during these meetings, and the team member is expected to complete said task by the given deadline. We have also established an open and non-judging setting for communicating whatever we need to accomplish. This may include help needed on a segment of code or criticizing someone. 
 
-* What coordination and planning practices will you follow? Identify daily scrums, sprint planning meetings, ad hoc meetings, or other ways of coordinating work.
-Weekly in class meetings every Tuesday and Thursday. We have also scheduled additional meeting time every tuesday after lab. The Thursday in class meeting are used to plan the week with the meetings on Tuesday used to complete any additional work that needs to be done in person before the Thursday morning deadline. Virtual meetings are scheduled on wednesday to go over work and verify that everything has been completed. After our initial meeting on Thursday we assign work and post to our facebook group chat with sprint expectations for each person in the group. This allows us to check in with everyone’s assigned section during the meeting on Tuesday and figure out what needs to be completed. 
+**What coordination and planning practices will you follow?**
+- Weekly in class meetings every Tuesday and Thursday. We have also scheduled additional meeting time every tuesday after lab. The Thursday in class meeting are used to plan the week with the meetings on Tuesday used to complete any additional work that needs to be done in person before the Thursday morning deadline. Virtual meetings are scheduled on Wednesday to go over work and verify that everything has been completed. After our initial meeting on Thursday we assign work and post to our facebook group chat with sprint expectations for each person in the group. This allows us to check in with everyone’s assigned section during the meeting on Tuesday and figure out what needs to be completed. 
 
-* Who will own each of the components in your architecture?
-Andrew and Constance will be working on the Graph, Checklist, Color palette, Event Hover, and Add Event which they will be working closely with Phillip on the Color Palette and Add Event, and working with Juan, Ben and Phillip on the Graph. Juan and Ben will be working on the Sign Up, Sign In, and Toolbar which they will be working closely with Andrew and Constance on the Sign Up and Sign In. Phillip will be working on the Event Edit and Event Details and will be working closely with Constance and Andrew with both components. 
 
-* By what date will you have a fully-built (but likely buggy) release candidate?
-We will have a fully-built program ready on 5/19 giving us almost two weeks to work on bugs. 
+**Who will own each of the components in your architecture?**
+- Andrew and Constance will be working on the Graph, Checklist, Color palette, Event Hover, and Add Event which they will be working closely with Phillip on the Color Palette and Add Event, and working with Juan, Ben and Phillip on the Graph. Juan and Ben will be working on the Sign Up, Sign In, and Toolbar which they will be working closely with Andrew and Constance on the Sign Up and Sign In. Phillip will be working on the Event Edit and Event Details and will be working closely with Constance and Andrew with both components. 
 
-* What practices will you use to know if you're making progress toward that release candidate?
-We created an excel progress sheet with estimated dates for completion. Each of us will check off the components that we own with red, yellow, and green to indicate whether each component has not been started, is in progress, or is finished. We are using this progress sheet so that everyone can stay updated on the progress of each component, which is important for members who have components that depend on each other. The visual factor of this progress sheet allows us to see how far along we are in the project as a whole at a glance.
+**By what date will you have a fully-built (but likely buggy) release candidate?**
+- We will have a fully-built program ready on 5/19 giving us almost two weeks to work on bugs. 
+
+**What practices will you use to know if you're making progress toward that release candidate?**
+- We created an excel progress sheet with estimated dates for completion. Each of us will check off the components that we own with red, yellow, and green to indicate whether each component has not been started, is in progress, or is finished. We are using this progress sheet so that everyone can stay updated on the progress of each component, which is important for members who have components that depend on each other. The visual factor of this progress sheet allows us to see how far along we are in the project as a whole at a glance.
 We will also use our weekly team meetings on Tuesdays to discuss our progress on each of our commitments. We will take this time to address any issues, changes, or concerns so that everyone on the team is up to date on the project as a whole. If anyone is stuck or has questions, they can be discussed during these team meetings or on Facebook Messenger to make sure that progress is not hindered.
 
-* What practices will you follow to improve your process if it's not working?
-We will have constant communication between teammates. If someone feels that they can't complete their task then we will help out or possible switch tasks if it seems someone would be more fit to finish it. We're going to continuously support each other to ensure our process does not fall through.
+**What practices will you follow to improve your process if it's not working?**
+- We will have constant communication between teammates. If someone feels that they can't complete their task then we will help out or possible switch tasks if it seems someone would be more fit to finish it. We're going to continuously support each other to ensure our process does not fall through.
 
-We also had a meeting early this quarter to discuss conflict resolution and how to discuss problems which are causing friction. We agreed to be honest and open with the group if anyone is having a problem with another member or if any member is having a problem with their assigned work. 
+- We also had a meeting early this quarter to discuss conflict resolution and how to discuss problems which are causing friction. We agreed to be honest and open with the group if anyone is having a problem with another member or if any member is having a problem with their assigned work. 
 
 
-* Deliverables Schedule 
+**Deliverables Schedule**
 5/19 Initial Release
 5/22 Evaluate
 5/31 Patch
 6/5 Reflect
 6/5 Present
-
 
