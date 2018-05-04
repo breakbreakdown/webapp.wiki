@@ -4,11 +4,15 @@
 - For general announcements we will use Facebook Messenger. For tasks that require a larger sense of urgency we will contact each other over the phone. We also have established a Google Hangout when we want to meet together to discuss something after our general weekly meeting. We usually define what needs to be done and by who during these meetings, and the team member is expected to complete said task by the given deadline. We have also established an open and non-judging setting for communicating whatever we need to accomplish. This may include help needed on a segment of code or criticizing someone. 
 
 **What coordination and planning practices will you follow?**
-- Weekly in class meetings every Tuesday and Thursday. We have also scheduled additional meeting time every tuesday after lab. The Thursday in class meeting are used to plan the week with the meetings on Tuesday used to complete any additional work that needs to be done in person before the Thursday morning deadline. Virtual meetings are scheduled on Wednesday to go over work and verify that everything has been completed. After our initial meeting on Thursday we assign work and post to our facebook group chat with sprint expectations for each person in the group. This allows us to check in with everyone’s assigned section during the meeting on Tuesday and figure out what needs to be completed. 
-
+- Weekly in class meetings every Tuesday and Thursday. We have also scheduled additional meeting time every tuesday after lab. The Thursday in class meeting are used to plan the week with the meetings on Tuesday used to complete any additional work that needs to be done in person before the Thursday morning deadline. Virtual meetings are scheduled on wednesday to go over work and verify that everything has been completed. After our initial meeting on Thursday we assign work and post to our facebook group chat with sprint expectations for each person in the group. This allows us to check in with everyone’s assigned section during the meeting on Tuesday and figure out what needs to be completed. 
 
 **Who will own each of the components in your architecture?**
-- Andrew and Constance will be working on the Graph, Checklist, Color palette, Event Hover, and Add Event which they will be working closely with Phillip on the Color Palette and Add Event, and working with Juan, Ben and Phillip on the Graph. Juan and Ben will be working on the Sign Up, Sign In, and Toolbar which they will be working closely with Andrew and Constance on the Sign Up and Sign In. Phillip will be working on the Event Edit and Event Details and will be working closely with Constance and Andrew with both components. 
+![schedule ](https://github.com/breakbreakdown/webapp/blob/master/img/schedule.png)
+- We divided the components of our application into three groups: home, user, and event.
+Andrew and Constance will be working on the main visual components on the home page of the application because they are more familiar with UI design and the design spec. Andrew will own the graph component because he is most comfortable working with the VictoryPi API. Constance will own the checklist because the checklist makes changes to the graph and she will be able to work closely with Andrew on that.
+Juan and Ben will be working on the components that have to do with the users. They are familiar with working with Sign in/Sign up functionality using google accounts in firebase and setting up data storage in firebase so they will be working as a team on that component. 
+Phillip is familiar working with data in Firebase and therefore be working on Event Edit, Event Details, and the Event component. 
+
 
 **By what date will you have a fully-built (but likely buggy) release candidate?**
 - We will have a fully-built program ready on 5/19 giving us almost two weeks to work on bugs. 
@@ -29,4 +33,3 @@ We will also use our weekly team meetings on Tuesdays to discuss our progress on
 5/31 Patch
 6/5 Reflect
 6/5 Present
-
