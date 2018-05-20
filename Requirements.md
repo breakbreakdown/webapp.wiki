@@ -20,7 +20,7 @@
       - Gill Sans MT
       - RGB(0, 0, 0)
   - Buttons
-    - Sign In, Sign Up, Add Event, Settings - RGB(117, 176, 209)
+    - Google Sign in Button
     - Save and Edit - RGB(159, 198, 136)
     - Delete and Cancel - RGB(210, 85,115)
   - 16 Event Label Colors
@@ -41,50 +41,13 @@
     - RGB(117,85,233)
     - RGB(209,96,121)
 
-**Sign-Up**
-![signup ](https://github.com/breakbreakdown/webapp/blob/master/img/signup.png)
-- Fields
-  - Name (text field)
-  - Email (text field)
-    - Check for valid email using \*\*\*\*\*@\*\*\*\*\*.\*\*\*(com, edu,net, gov, org) format
-    - Email is stored in Firebase
-  - Password (text field)
-    - Password is stored in Firebase
-  - Confirm password (text field)
-    - Checks if the password is the same as the password in the first password field
-
-- Connect google account (required)
-  - Required fields to login to google
-    - Email
-    - Password
-  - Confirm button
-    - If confirmed, marks the account as a google calendar user in the database
-    - If user is a google calendar user, checks their google calendar daily to pull events from their calendar into our application.
-- Link to Sign-In page (&quot;Already a member?&quot;)
-  - Sends you to the sign in page
-- Sign-up button
-  - Clicking sign-up button will send you to homepage
-  - Sends all the fields to the database to store (Name, email, password)
-
 **Sign-In**
 ![signin ](https://github.com/breakbreakdown/webapp/blob/master/img/signin.png)
 - Fields
   - Input data
-    - Email (text field)
-      - Not valid email
-        - Throw error message telling the user &quot;Not a valid email or password&quot;
-        - Link to sign up page
-    - Password (text field)
-      - Not valid password,
-        - Throw error telling them &quot;Not a valid email or password&quot;
-        - Link to sign-up page
-  - Sign-in button
-    - Clicking sign-in button will send you to homepage
-    - Checks database to see if email and password matches the input data
-  - Link to Sign-up page
-    - Sends you to the sign up page
-
-
+    - Sign-in button
+      - Sign-in button(Google). Don’t use image above, just have a Google Sign in Button
+      - Clicking sign-in button will send you to homepage
 
 **Add Event (popup)**
 ![add event ](https://github.com/breakbreakdown/webapp/blob/master/img/AddEvent.png)
@@ -98,21 +61,15 @@
   - Start/End time/Estimated Time
     - Selector if its a scheduled event (class, work, etc...) or non-scheduled task (clean room, do laundry, etc...)
       - If scheduled
-        - Start time drop down menu that indicates what time the scheduled event starts in intervals of 30 minutes
-        - End time drop down menu that indicates what time the scheduled event ends in intervals of 30 minutes
-        - AM/PM drop down menu for users to indicate if its AM or PM
-        - End time must be after start time. If not, show red error under fields that say &quot;End time can not be before start time&quot;
+        - Uses a start and end time picker popup to select start and end times
+        - End time must be after start time. If not, show red error under fields that say “End time can not be before start time”
       - If non-scheduled task
         - Sent to google calendar API as all day event
         - Hour field to indicated how many hours the task will take
         - Minute field to indicate how many minutes the event will take.
   - Color
     - Scroller menu of preset colors
-    - Red, blue, green, yellow, orange, pink; any shade of these colors
-    - 16 preset colors limit
-    - One custom color that takes in rgb input
-      - RGB slider with color preview next to slider
-      - Sets the event color based on the rgb that the user has provided
+    - User can not choose a custom color, can only select from preselected colors
   - Location (text field only, since there is no GPS compatibility)
     - Input location of the event as text
     - Null accepted
@@ -180,37 +137,12 @@
   - Opens Edit Settings popup
 - X button on top right that closes popup and shows home screen
 
-
-
-**Edit Settings (popup)**
-![EditSetting ](https://github.com/breakbreakdown/webapp/blob/master/img/EditSetting.png)
-- Email Field and Google Account Field
-  - Text input pre filled with users current email
-  - Allows users to edit the text
-  - Change email/ change Google Account button
-    - Confirm popup to confirm change
-  - Accept button
-    - Checks if text box is different than user&#39;s current email
-    - If it&#39;s not different, clicking it shows error saying &quot;Email not changed&quot;
-    - If it is different, clicking it changes email in our database and shows green message saying &quot;Change email successful&quot;
-   - Cancel button
-      - Changes email in Email/Google Account field back to current saved email in database
-- Change password
-  - Unhides a &quot;Current Password&quot; field, &quot;New Password&quot; field, and a &quot;Confirm New Password Field&quot;
-  - Unhides a confirm button.
-  - Confirm button
-    - Checks if current password field matches the current password of the user. If not show error under that field saying &quot;Wrong Password&quot;
-    - Checks if New Password and Confirm New Password field matches each other. If not, show error under Confirm New Password Field that says &quot;Passwords do not match&quot;
-- X button on top right that closes the popup. Shows home screen.
-
-
-
 **Header Bar**
 ![homescreen ](https://github.com/breakbreakdown/webapp/blob/master/img/homescreen.png)
 - Profile icon with user name on left of bar
 - Calendar icon with day of week, month, and day in middle of bar
 - Clock icon with current time on right of bar
-- Settings icon on right of bar
+- Logout Button on right of bar logs the user out on click and brings them back to the sign in page
 
 **Checklist**
 
