@@ -61,18 +61,18 @@
   - Start/End time/Estimated Time (COMPLETE)
     - Selector if its a scheduled event (class, work, etc...) or non-scheduled task (clean room, do laundry, etc...)
       - If scheduled
-        - Uses a start and end time picker popup to select start and end times
-        - End time must be after start time. If not, show red error under fields that say “End time can not be before start time”
+        - Uses a start and end time picker popup to select start and end times (COMPLETE)
+        - End time must be after start time. If not, show red error under fields that say “End time can not be before start time” (COMPLETE)
       - If non-scheduled task
-        - Sent to google calendar API as all day event
-        - Hour field to indicated how many hours the task will take
-        - Minute field to indicate how many minutes the event will take.
+        - Sent to google calendar API as all day event (INCOMPLETE)
+        - Hour field to indicated how many hours the task will take (COMPLETE)
+        - Minute field to indicate how many minutes the event will take. (COMPLETE) 
   - Color (INCOMPLETE KIND OF)
-    - Scroller menu of preset colors
-    - User can not choose a custom color, can only select from preselected colors
+    - Scroller menu of preset colors (COMPLETE KIND OF CHANGED TO BUTTONS)
+    - User can not choose a custom color, can only select from preselected colors (COMPLETE)
   - Location (text field only, since there is no GPS compatibility) (COMPLETE)
-    - Input location of the event as text
-    - Null accepted
+    - Input location of the event as text (COMPLETE)
+    - Null accepted (COMPLETE)
   - Recurring ()
     - Drop-down menu
       - If on, unhide input fields
