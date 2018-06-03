@@ -49,7 +49,7 @@
       - Sign-in button(Google). Don’t use image above, just have a Google Sign in Button
       - Clicking sign-in button will send you to homepage
 
-**Add Event (popup)**
+**Add Event (popup)** (COMPLETE)
 ![add event ](https://github.com/breakbreakdown/webapp/blob/master/img/AddEvent.png)
 - Adds new event and also adds it to the user&#39;s google calendar (COMPLETE)
 - Fields 
